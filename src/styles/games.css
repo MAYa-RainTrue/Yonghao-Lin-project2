@@ -1,0 +1,112 @@
+.games-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 28px 18px 40px;
+}
+
+.games-hero {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 10px 24px rgba(0, 18, 25, 0.06);
+}
+
+.games-title {
+    margin: 0;
+    font-size: 2.6rem;
+    line-height: 1.1;
+    color: var(--color-deep);
+}
+
+.games-subtitle {
+    margin: 14px 0 0;
+    max-width: 60ch;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--text-soft);
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 24px;
+}
+
+.mode-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 10px 24px rgba(0, 18, 25, 0.06);
+}
+
+.mode-card__tag {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--color-cream);
+    color: var(--color-dark);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.mode-card h2 {
+    margin: 0;
+    font-size: 2rem;
+    color: var(--color-deep);
+}
+
+.mode-card p {
+    margin: 14px 0 0;
+    line-height: 1.7;
+    color: var(--text-soft);
+}
+
+.mode-card__list {
+    margin: 16px 0 0;
+    padding-left: 20px;
+    color: var(--text-soft);
+    line-height: 1.8;
+}
+
+.mode-card__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 18px;
+    padding: 11px 18px;
+    border-radius: 14px;
+    background: var(--color-teal);
+    color: white;
+    font-weight: 700;
+    transition: transform 120ms ease, background 120ms ease;
+}
+
+.mode-card__button:hover {
+    background: var(--color-dark);
+    transform: translateY(-1px);
+}
+
+.mode-card__author {
+    margin: 10px 0 0;
+    font-weight: 700;
+    color: var(--color-dark);
+}
+
+@media (max-width: 850px) {
+    .games-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .games-page {
+        padding: 22px 14px 34px;
+    }
+
+    .games-title {
+        font-size: 2.1rem;
+    }
+}
